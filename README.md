@@ -7,10 +7,8 @@ Nicht für Suchmaschinen: `robots.txt` und `noindex` sperren die Indexierung.
 
 Eine einzige Seite (`index.html`) mit Ansichten, die über die Adresse gewählt werden:
 
-- `#serien` Start: sieben Serien als Liste, daneben das Bild der gewählten Serie
-- `#feld`, `#schwarz`, `#schicht`, `#tusche`, `#streifen`, `#spachtel`, `#guss`: je eine Serie, ein Bild pro Bildschirm (Pfeiltasten blättern)
-- `#feld-03` öffnet eine einzelne Arbeit
-- `#kontaktbogen` alle 39 Arbeiten auf dunklem Grund, jede Serie eine Zeile
+- `#serien` Start: die sieben ausgewählten Arbeiten als Liste, daneben das gewählte Bild
+- `#arbeiten`: alle sieben, ein Bild pro Bildschirm (Pfeiltasten blättern); `#arbeiten-03` öffnet eine einzelne Arbeit
 - `#ueber` Porträt und Biografie (Text von alextiffert.com, Stand 18.12.2026)
 - `#kontakt`, `#logo`
 
@@ -24,8 +22,10 @@ Eine einzige Seite (`index.html`) mit Ansichten, die über die Adresse gewählt 
 
 ## Stand
 
+Am 18.12.2026 von 39 Arbeiten in sieben Serien auf sieben Arbeiten reduziert: Schwarz 04, Schwarz 05, Spachtel 02, Streifen 06, Feld 01, Tusche 04, Tusche 01. Schwarz 04 ohne Rahmen zugeschnitten und im Weißabgleich korrigiert, Tusche 01 und 04 ohne Bildschirmrand und mit neutralem Papierweiß, Streifen 06 oben beschnitten. `index.html` ist danach von Hand angepasst; `_quelle/site_build.py` erzeugt noch die alte Fassung mit 39 Arbeiten.
+
 - Serien, Serientexte und Technikangaben sind Vorschläge zur Abstimmung.
 - Titel, Jahr, Technik und Format der einzelnen Arbeiten fehlen noch. Die Bilder tragen Serie und Nummer.
-- Sechs Bilder sind kleiner als 1200 Pixel und sollten neu fotografiert werden: Feld 02, Schwarz 01, Schwarz 02, Tusche 01, Tusche 04, Guss 04.
+- Neu fotografieren: Tusche 01 und Tusche 04 (unter 1200 Pixel), Streifen 06 (Spiegelungen von Bäumen im Lack), Schwarz 04 (nur 1280 Pixel, Licht vom Fenster).
 
 Alle Rechte an den Bildern und Texten liegen bei Alex Tiffert. Keine Cookies, kein Tracking, keine fremden Dateien.
