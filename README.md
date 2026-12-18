@@ -7,8 +7,8 @@ Nicht für Suchmaschinen: `robots.txt` und `noindex` sperren die Indexierung.
 
 Eine einzige Seite (`index.html`) mit Ansichten, die über die Adresse gewählt werden:
 
-- `#serien` Start: die sieben ausgewählten Arbeiten als Liste, daneben das gewählte Bild
-- `#arbeiten`: alle sieben, ein Bild pro Bildschirm (Pfeiltasten blättern); `#arbeiten-03` öffnet eine einzelne Arbeit
+- `#serien` Start: die zehn ausgewählten Arbeiten als Liste, daneben das gewählte Bild
+- `#arbeiten`: alle zehn, ein Bild pro Bildschirm (Pfeiltasten blättern); `#arbeiten-03` öffnet eine einzelne Arbeit
 - `#ueber` Porträt und Biografie (Text von alextiffert.com, Stand 18.12.2026)
 - `#kontakt`, `#logo`
 
@@ -21,6 +21,8 @@ Eine einzige Seite (`index.html`) mit Ansichten, die über die Adresse gewählt 
 - `_quelle/site_build.py` erzeugt `index.html` und die Bilder, `_quelle/logo_build.py` die Logos, `_quelle/quelle.json` nennt zu jedem Bild die Ursprungsdatei
 
 ## Stand
+
+Am 18.12.2026 abends um drei neu gelieferte Arbeiten auf zehn erweitert: Schicht 01 (Gelb), Schicht 02 (Orange und Gelb, Papierrand beschnitten), Feld 02 (Grau).
 
 Am 18.12.2026 von 39 Arbeiten in sieben Serien auf sieben Arbeiten reduziert: Schwarz 04, Schwarz 05, Spachtel 02, Streifen 06, Feld 01, Tusche 04, Tusche 01. Schwarz 04 ohne Rahmen zugeschnitten und im Weißabgleich korrigiert, Tusche 01 und 04 ohne Bildschirmrand und mit neutralem Papierweiß, Streifen 06 oben beschnitten. `index.html` ist danach von Hand angepasst; `_quelle/site_build.py` erzeugt noch die alte Fassung mit 39 Arbeiten.
 
