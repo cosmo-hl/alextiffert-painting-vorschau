@@ -4,7 +4,7 @@
 @font-face{font-family:"Cormorant Garamond";src:url(fonts/cormorant-garamond-latin-500-italic.woff2) format("woff2");font-weight:500;font-style:italic;font-display:swap}
 :root{--sans:"Inter",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;--serif:"Cormorant Garamond",Georgia,serif;
 --bg:#fff;--ink:#111;--mute:#6b6b6b;--dim:#bdb9b1;--line:#e7e4de;--gelb:#F5C400;--pad:28px;--top:64px}
-body[data-view="kontaktbogen"]{--bg:#111;--ink:#F3EEE6;--mute:#a9a49b;--dim:#6f6b64;--line:#2c2a27}
+body[data-view="alle"]{--bg:#111;--ink:#F3EEE6;--mute:#a9a49b;--dim:#6f6b64;--line:#2c2a27}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-padding-top:calc(var(--top) + 16px)}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;transition:background .25s,color .25s}
@@ -102,8 +102,8 @@ main{padding-top:var(--top)}
 .t{display:grid;gap:14px}.t2{grid-template-columns:1fr 1fr}.t3{grid-template-columns:repeat(3,1fr)}.gap{margin-top:14px}
 .f{display:flex;align-items:center;justify-content:center;gap:26px;min-height:220px;padding:34px;border:1px solid var(--line);background:#fff}
 .f.d{background:#111;border-color:#111}
-.f.p{background:#17130f url(bilder/atelier-1100.jpg) center/cover;border-color:#17130f;position:relative}
-.f.p::before{content:"";position:absolute;inset:0;background:rgba(12,10,8,.72)}.f.p img{position:relative}
+
+
 .cap{font-size:13px;color:var(--mute);margin:10px 0 0}
 
 .ft{display:flex;justify-content:space-between;gap:16px;padding:22px var(--pad);border-top:1px solid var(--line);font-size:12px;color:var(--mute)}
