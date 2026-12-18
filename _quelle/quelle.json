@@ -1,0 +1,218 @@
+{
+ "feld-01": {
+  "quelle": "Übertragung/Fotos/IMG_3294.jpeg",
+  "schluessel": "wasser-13",
+  "lange_seite": 1600
+ },
+ "feld-02": {
+  "quelle": "Nachlieferung 2026-12-18, 624EBB69",
+  "schluessel": "624EBB69",
+  "lange_seite": 1026
+ },
+ "feld-03": {
+  "quelle": "Übertragung/Fotos/IMG_3255.jpeg",
+  "schluessel": "nebel-4",
+  "lange_seite": 1600
+ },
+ "feld-04": {
+  "quelle": "Nachlieferung 2026-12-18, CB31C9C6",
+  "schluessel": "CB31C9C6",
+  "lange_seite": 1600
+ },
+ "feld-05": {
+  "quelle": "Übertragung/Fotos/IMG_3257.jpeg",
+  "schluessel": "wasser-12",
+  "lange_seite": 1600
+ },
+ "schwarz-01": {
+  "quelle": "Fotos/IMG_9937.jpeg",
+  "schluessel": "nacht-2",
+  "lange_seite": 1190
+ },
+ "schwarz-02": {
+  "quelle": "Fotos/IMG_9937 (1).jpeg",
+  "schluessel": "nacht-1",
+  "lange_seite": 677
+ },
+ "schwarz-03": {
+  "quelle": "Nachlieferung 2026-12-18, 29C05766",
+  "schluessel": "29C05766",
+  "lange_seite": 1600
+ },
+ "schwarz-04": {
+  "quelle": "Fotos/IMG_3117.jpeg",
+  "schluessel": "wasser-7",
+  "lange_seite": 1280
+ },
+ "schwarz-05": {
+  "quelle": "Übertragung/Fotos/IMG_0018.jpeg",
+  "schluessel": "nacht-5",
+  "lange_seite": 1600
+ },
+ "schicht-01": {
+  "quelle": "Übertragung/Fotos/IMG_3253.jpeg",
+  "schluessel": "nebel-3",
+  "lange_seite": 1600
+ },
+ "schicht-02": {
+  "quelle": "Übertragung/Fotos/IMG_3256.jpeg",
+  "schluessel": "nebel-5",
+  "lange_seite": 1600
+ },
+ "schicht-03": {
+  "quelle": "Nachlieferung 2026-12-18, D84B20A3",
+  "schluessel": "D84B20A3",
+  "lange_seite": 1208
+ },
+ "schicht-04": {
+  "quelle": "Übertragung/Fotos/Neuer Ordner mit Objekten/IMG_0394.jpeg",
+  "schluessel": "wiese-6",
+  "lange_seite": 1600
+ },
+ "schicht-05": {
+  "quelle": "Übertragung/Fotos/IMG_9601.jpeg",
+  "schluessel": "glut-3",
+  "lange_seite": 1600
+ },
+ "schicht-06": {
+  "quelle": "Nachlieferung 2026-12-18, U_CBAFDEBC",
+  "schluessel": "glut-2",
+  "lange_seite": 1600
+ },
+ "tusche-01": {
+  "quelle": "Nachlieferung 2026-12-18, 1ABE2AF8",
+  "schluessel": "1ABE2AF8",
+  "lange_seite": 1104
+ },
+ "tusche-02": {
+  "quelle": "Nachlieferung 2026-12-18, 57AF7365",
+  "schluessel": "57AF7365",
+  "lange_seite": 1284
+ },
+ "tusche-03": {
+  "quelle": "Nachlieferung 2026-12-18, E1C92014",
+  "schluessel": "E1C92014",
+  "lange_seite": 1381
+ },
+ "tusche-04": {
+  "quelle": "Nachlieferung 2026-12-18, 5F454A9B",
+  "schluessel": "5F454A9B",
+  "lange_seite": 1118
+ },
+ "streifen-01": {
+  "quelle": "Übertragung/Fotos/IMG_0517.jpeg",
+  "schluessel": "spiel-6",
+  "lange_seite": 1600
+ },
+ "streifen-02": {
+  "quelle": "Übertragung/Fotos/IMG_0515.jpeg",
+  "schluessel": "spiel-4",
+  "lange_seite": 1600
+ },
+ "streifen-03": {
+  "quelle": "Übertragung/Fotos/IMG_0516.jpeg",
+  "schluessel": "spiel-5",
+  "lange_seite": 1600
+ },
+ "streifen-04": {
+  "quelle": "Übertragung/Fotos/IMG_2739.jpeg",
+  "schluessel": "spiel-14",
+  "lange_seite": 1600
+ },
+ "streifen-05": {
+  "quelle": "Übertragung/Fotos/IMG_0855.jpeg",
+  "schluessel": "spiel-9",
+  "lange_seite": 1600
+ },
+ "streifen-06": {
+  "quelle": "Fotos/IMG_2641.jpeg",
+  "schluessel": "glut-5",
+  "lange_seite": 1280
+ },
+ "streifen-07": {
+  "quelle": "Übertragung/Fotos/IMG_9704.jpeg",
+  "schluessel": "wiese-4",
+  "lange_seite": 1600
+ },
+ "spachtel-01": {
+  "quelle": "Übertragung/Fotos/IMG_2820.jpeg",
+  "schluessel": "wasser-1",
+  "lange_seite": 1600
+ },
+ "spachtel-02": {
+  "quelle": "Fotos/IMG_3119.jpeg",
+  "schluessel": "wasser-8",
+  "lange_seite": 1280
+ },
+ "spachtel-03": {
+  "quelle": "Übertragung/Fotos/IMG_3254 (1).jpeg",
+  "schluessel": "wasser-11",
+  "lange_seite": 1600
+ },
+ "spachtel-04": {
+  "quelle": "Übertragung/Fotos/IMG_1378.jpeg",
+  "schluessel": "spiel-10",
+  "lange_seite": 1600
+ },
+ "spachtel-05": {
+  "quelle": "Nachlieferung 2026-12-18, U_80D15B77",
+  "schluessel": "spiel-2",
+  "lange_seite": 1600
+ },
+ "spachtel-06": {
+  "quelle": "Fotos/IMG_2640.jpeg",
+  "schluessel": "spiel-13",
+  "lange_seite": 1280
+ },
+ "guss-01": {
+  "quelle": "Nachlieferung 2026-12-18, 35E31B71",
+  "schluessel": "35E31B71",
+  "lange_seite": 1484
+ },
+ "guss-02": {
+  "quelle": "Nachlieferung 2026-12-18, 02B5C812",
+  "schluessel": "02B5C812",
+  "lange_seite": 1489
+ },
+ "guss-03": {
+  "quelle": "Nachlieferung 2026-12-18, 3582CB07",
+  "schluessel": "3582CB07",
+  "lange_seite": 1489
+ },
+ "guss-04": {
+  "quelle": "Nachlieferung 2026-12-18, B97B0B08",
+  "schluessel": "B97B0B08",
+  "lange_seite": 888
+ },
+ "guss-05": {
+  "quelle": "Nachlieferung 2026-12-18, 6F078219",
+  "schluessel": "6F078219",
+  "lange_seite": 1470
+ },
+ "guss-06": {
+  "quelle": "Übertragung/Fotos/IMG_3505.jpeg",
+  "schluessel": "glut-6",
+  "lange_seite": 1600
+ },
+ "portraet": {
+  "schluessel": "U_C968CC21",
+  "groesse": [
+   768,
+   1024
+  ]
+ },
+ "atelier": {
+  "schluessel": "U_C569FAF5",
+  "groesse": [
+   768,
+   1024
+  ]
+ },
+ "glaskugel": {
+  "schluessel": "46127683",
+  "groesse": [
+   972,
+   668
+  ]
+ }
+}
