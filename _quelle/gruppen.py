@@ -7,6 +7,8 @@ G=[("nacht","Nacht","Dunkler Grund, Farbe als Licht.",[1,2,3,17]),
    ("linie","Linie","Farbe, mit dem Kamm gezogen.",[20,21]),
    ("stille","Stille","Fast leere Flächen, wenige Eingriffe.",[7,8,18,19]),
    ("tusche","Tusche","Ein Fleck, viel Papier. Und der Blick ganz nah.",[9,10,11,12,13])]
+D=set(range(11,24))
+def det(n): return ', Detail' if n in D else ''
 def sz(n,s): return Image.open(f"{B}/arbeiten-{n:02d}-{s}.jpg").size
 N=sum(len(g[3]) for g in G)
 def img(n,s,cap,extra=""):
@@ -14,12 +16,12 @@ def img(n,s,cap,extra=""):
 idx="";sec="";kb=""
 for gi,(slug,name,lead,ns) in enumerate(G,1):
     w,h=sz(ns[0],1600)
-    idx+=f'<li><a href="#{slug}"{" class=on" if gi==1 else ""} data-src="bilder/arbeiten-{ns[0]:02d}-1600.jpg" data-w="{w}" data-h="{h}" data-cap="{name} 01"><span class="no">{gi:02d}</span><span class="nm">{name}</span><sup>{len(ns)}</sup></a></li>'
+    idx+=f'<li><a href="#{slug}"{" class=on" if gi==1 else ""} data-src="bilder/arbeiten-{ns[0]:02d}-1600.jpg" data-w="{w}" data-h="{h}" data-cap="{name} 01{det(ns[0])}"><span class="no">{gi:02d}</span><span class="nm">{name}</span><sup>{len(ns)}</sup></a></li>'
     strip="";works="";fr=""
     for i,n in enumerate(ns,1):
         cap=f"{name} {i:02d}"; wid=f"{slug}-{i:02d}"; w6=sz(n,600)[0]; w16=sz(n,1600)[0]
         strip+=f'<a href="#{wid}"><span>{i:02d}</span>{img(n,600,cap)}</a>'
-        works+=f'<figure id="{wid}">{img(n,1600,cap,f""" srcset="bilder/arbeiten-{n:02d}-600.jpg {w6}w, bilder/arbeiten-{n:02d}-1600.jpg {w16}w" sizes="(max-width:820px) 94vw, 80vw\""""+("" if i==1 else " loading=lazy decoding=async"))}<figcaption><span>{cap}</span><span>{i:02d} / {len(ns):02d}</span></figcaption></figure>'
+        works+=f'<figure id="{wid}">{img(n,1600,cap,f""" srcset="bilder/arbeiten-{n:02d}-600.jpg {w6}w, bilder/arbeiten-{n:02d}-1600.jpg {w16}w" sizes="(max-width:820px) 94vw, 80vw\""""+("" if i==1 else " loading=lazy decoding=async"))}<figcaption><span>{cap}{det(n)}</span><span>{i:02d} / {len(ns):02d}</span></figcaption></figure>'
         fr+=f'<a href="#{wid}">{img(n,600,cap)}<span>{i:02d}</span></a>'
     p=G[gi-2]; q=G[gi%len(G)]
     sec+=f'''<section class="view serie" id="v-{slug}" data-title="{name}" hidden>
