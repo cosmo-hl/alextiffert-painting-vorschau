@@ -7,9 +7,9 @@ Nicht für Suchmaschinen: `robots.txt` und `noindex` sperren die Indexierung.
 
 Eine einzige Seite (`index.html`) mit Ansichten, die über die Adresse gewählt werden:
 
-- `#serien` Start: vier Gruppen als Liste (Nacht, Farbe, Stille, Tusche), daneben das Bild der gewählten Gruppe
-- `#nacht`, `#farbe`, `#stille`, `#tusche`: je eine Gruppe, ein Bild pro Bildschirm (Pfeiltasten blättern); `#tusche-03` öffnet eine einzelne Arbeit
-- `#alle` Übersicht aller 13 Arbeiten auf dunklem Grund, jede Gruppe eine Zeile
+- `#serien` Start: sechs Gruppen als Liste (Nacht, Glut, Farbe, Linie, Stille, Tusche), daneben das Bild der gewählten Gruppe
+- `#nacht`, `#glut`, `#farbe`, `#linie`, `#stille`, `#tusche`: je eine Gruppe, ein Bild pro Bildschirm (Pfeiltasten blättern); `#tusche-03` öffnet eine einzelne Arbeit
+- `#alle` Übersicht aller 23 Arbeiten auf dunklem Grund, jede Gruppe eine Zeile
 - `#ueber`, `#kontakt`, `#logo`
 
 Die Bezüge zur Fotografie und zur Serie Layers sind entfernt.
